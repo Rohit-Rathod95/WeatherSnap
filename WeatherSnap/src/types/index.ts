@@ -25,12 +25,18 @@ export interface Weather {
  * Report interface for weather report entries
  */
 export interface Report {
-  id: string;
-  weather: Weather;
+  id: number;
+  cityName: string;
+  country: string;
+  temperature: number;
+  condition: string;
+  humidity: number;
+  windSpeed: number;
+  pressure: number;
   imagePath: string;
   compressedImagePath: string;
-  notes: string;
   originalSize: number;
   compressedSize: number;
-  createdAt: Date;
+  notes: string;
+  createdAt: string;
 }
